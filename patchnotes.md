@@ -1,3 +1,7 @@
+[h1]v0.1.22[/h1]
+- card images now render with the higher resolution portrait image
+- fix for baselib update
+
 [h1]v0.1.21[/h1]
 - fix for latest beta
 

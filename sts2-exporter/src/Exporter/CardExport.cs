@@ -250,6 +250,7 @@ public class CardExport : ItemExport, IImageExport {
             card.Position = (Vector2)ImgSize / 2f;
             card.Model = model;
             card.UpdateVisuals(PileType.None, CardPreviewMode.Normal);
+            card.SetPortraitTexture(model.BigPortrait);
             if ((forceBeta || (Upgrades == 0 ? config.BaseCardIsBetaArt : config.UpgradedCardIsBetaArt)) && model.HasBetaPortrait)
                 card.GetNode<TextureRect>(model.Rarity == CardRarity.Ancient ? "%AncientPortrait" : "%Portrait").Texture = ResourceLoader.Load<Texture2D>(model.BetaPortraitPath, null, ResourceLoader.CacheMode.Reuse);
         });
